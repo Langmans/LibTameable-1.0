@@ -13,8 +13,8 @@
 --
 -- Lists and tables the library returns are its own: read them, never change them.
 
--- MINOR goes up by one with every release, and the release tag is the same number (README). The
--- data files carry the MINOR they were built for.
+-- MINOR goes up by one with every new feature, and a release's tag is the MINOR it ships (README).
+-- The data files carry the MINOR they were built for.
 local MAJOR, MINOR = "LibTameable-1.0", 1
 
 ---@type LibTameable?

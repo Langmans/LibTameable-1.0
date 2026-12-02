@@ -116,9 +116,9 @@ lua tests/check.lua format   # format all Lua
 `tests/setup-lua.ps1` sets up Lua 5.1 and the test tools on Windows inside
 `.lua\`. The language server must resolve every symbol (type coverage 100%).
 
-Releases: MINOR in `LibTameable-1.0.lua` goes up by one with every release and
-the tag is the same number; the data files carry the MINOR they were built for,
-so they are regenerated with each release. Raise MINOR, regenerate, commit, then
-tag: CI fails on a tag that is not MINOR, and a spec on a data file built for
-another MINOR. Between releases MINOR stays: an addon embedding the library
-pins a commit, and every addon pins the same one while MINOR is unchanged.
+Versions: MINOR in `LibTameable-1.0.lua` goes up by one with every new feature
+(new data counts), so two addons that embed different copies get the one that
+can do the most; a release's tag is the MINOR it ships. The data files carry the
+MINOR they were built for, so they are regenerated with every raise: raise MINOR,
+regenerate, commit. CI fails on a tag that is not MINOR, and a spec on a data
+file built for another MINOR. An addon embedding the library pins a commit.
