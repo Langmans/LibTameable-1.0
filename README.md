@@ -5,8 +5,14 @@
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](https://github.com/Langmans/LibTameable-1.0/blob/main/LICENSE)
 
 A library with the hunter pet abilities each tameable beast teaches, and where
-to find that beast. On the clients where a hunter learns pet abilities from the
-beasts they tame (Beast Training, removed in patch 3.0.2):
+to find that beast.
+
+> [!NOTE]
+> **Inspiration:** Huntsworn's beast finder: which beast teaches the next rank of an ability, and
+> where is it? The teaching beasts come from Tamed by moody (MIT).
+
+On the clients where a hunter learns pet abilities from the beasts they tame
+(Beast Training, removed in patch 3.0.2):
 
 | Client | Ranks | Teaching beasts |
 |---|---|---|
