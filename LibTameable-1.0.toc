@@ -4,6 +4,7 @@
 ## IconTexture: Interface\Icons\Ability_Hunter_BeastTaming
 ## Author: Langmans
 ## Version: @project-version@
+## Category: Library
 ## X-License: GPL-3.0-or-later
 
 Libs\LibStub\LibStub.lua
